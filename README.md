@@ -1,0 +1,2 @@
+# Ergashev-
+choʻ tam
